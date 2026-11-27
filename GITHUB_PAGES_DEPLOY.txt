@@ -1,0 +1,9 @@
+GitHub Pages 배포 방법
+
+1. 이 ZIP을 압축 해제합니다.
+2. 압축 해제된 폴더 안의 index.html, style.css, app.js, explorer.js, data.js, README.md, data/, source_data/, tools/ 등을 GitHub 저장소 루트에 업로드합니다.
+3. GitHub 저장소 Settings > Pages > Build and deployment에서 Deploy from a branch를 선택합니다.
+4. Branch: main / Folder: /(root)를 선택하고 Save를 누릅니다.
+5. 배포 완료 후 https://<계정>.github.io/<저장소>/ 에 접속합니다.
+
+중요: data/io/ 폴더 전체가 함께 업로드되어야 자료 불러오기 기능이 작동합니다.
